@@ -8,3 +8,5 @@ Need to create APS app to run this as "APS app using PKCE". Need the app key for
 Need to allow this APS app on the Forma hubs of your choice.
 
 User needs permissions for the files he wants to find.
+
+<img src=image.png>
